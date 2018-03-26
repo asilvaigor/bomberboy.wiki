@@ -1,4 +1,3 @@
-# BomberBoy
 BomberBoy game project for CES-22 course in ITA. It is a clone of the classic 
 multiplayer Bomberman game.
 
