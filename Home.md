@@ -1,6 +1,5 @@
 # About
-BomberBoy game project for CES-22 course in ITA. It is a clone of the classic 
-multiplayer Bomberman game.
+BomberBoy game project for CES-22 course in ITA. It is a clone of the classic multiplayer Bomberman game. It is completely written in python using the Pygame library.
 
 # Directory Structure
 
