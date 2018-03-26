@@ -1,6 +1,6 @@
 The core folder is divided in engine, game_objects, map, ui and utils folders.
 
-## Engine
+## [Engine](https://github.com/igoralbuq/bomberboy/wiki/Engine)
 Module which does the integration of the other modules and runs the game itself.
 
 ## Game Objects
